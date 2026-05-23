@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".ShopDetails">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="473dp"
+        android:background="@drawable/registration">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/reg_gredient" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_marginLeft="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Shop Details"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/white"
+        android:textSize="20dp"></TextView>
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="bottom"
+            android:orientation="vertical">
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Shop Name"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_add_business_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtshopname"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="text"
+                    android:maxLength="11"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint="Shop address"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_add_location_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtowneraddress"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="text"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contact Number"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_call_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtownercontact"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Number of Beautician"
+                android:inputType="number"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_call_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtownernumbemp"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Shop About...."
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_description_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtsalonabout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/graydark"
+                    android:maxLines="5"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="20dp"></View>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnsalondetils"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/colorPrimaryDark"
+                android:text="Next"
+                android:textColor="@color/black"
+                android:textSize="18dp">
+            </androidx.appcompat.widget.AppCompatButton>
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

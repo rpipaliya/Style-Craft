@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" >
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <permission
+        android:name="your.package.name.permission.C2D_MESSAGE"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="your.package.name.permission.C2D_MESSAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION"
+        tools:ignore="CoarseFineLocation" />
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <queries>
+
+        <!-- List of apps which you want to support for Intent pay -->
+        <package android:name="com.google.android.apps.nbu.paisa.user" />
+        <package android:name="com.phonepe.app" />
+
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/applogo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/applogo"
+        android:supportsRtl="true"
+        android:theme="@style/Base.Theme.Salon_app_6"
+        tools:targetApi="31" >
+        <activity
+            android:name=".Customer.CategorySerch"
+            android:exported="false" />
+        <activity
+            android:name=".splashScreen"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Customer.advertaize"
+            android:exported="true" >
+
+            <!-- <intent-filter> -->
+            <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+            <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+            <!-- </intent-filter> -->
+        </activity>
+        <activity
+            android:name=".Customer.customersetting"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Salon_app_6" />
+        <activity
+            android:name=".Customer.LikedSaloonActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Owner.OwnerBookingDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.CompletedAndCancelledBookingDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.BookingDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.searching"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.BookinHistoryFragment"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.BillOfService"
+            android:exported="false" />
+        <activity
+            android:name=".Owner.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.SeeAllSaloon"
+            android:exported="false" />
+        <activity
+            android:name=".shopimage"
+            android:exported="false" />
+        <activity
+            android:name=".ShopDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.SelectTimeSloat"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.ServiceDetailsCustomer"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".Customer.SelectedBookedItem" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".Customer.BookingTImeSloat"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.ViewServiceBook"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.ShowCategory"
+            android:exported="false" />
+        <activity
+            android:name=".Owner.viewService"
+            android:exported="false" />
+        <activity
+            android:name=".Owner.ownerProfile"
+            android:exported="false" />
+        <activity
+            android:name=".forgotPassword"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".Customer.selectService" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".Owner.TimeSchedule"
+            android:exported="false" />
+        <activity
+            android:name=".Owner.ownerMainscreen"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".Owner.manageCategory" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".Customer.customerMainscreen"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".Owner.addCategory" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".Customer.salonDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.userProfile"
+            android:exported="false" />
+        <activity
+            android:name=".mainIntroScreen"
+            android:exported="true" >
+        </activity>
+        <activity
+            android:name=".introscreen3"
+            android:exported="false" />
+        <activity
+            android:name=".introscreen2"
+            android:exported="false" />
+        <activity
+            android:name=".introscreen1"
+            android:exported="false" />
+        <activity
+            android:name=".verificationPage"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerSignupPage"
+            android:exported="false" />
+        <activity
+            android:name=".OwnerSignupPage"
+            android:exported="false" />
+        <activity
+            android:name=".UserSelection"
+            android:exported="false" />
+        <activity
+            android:name=".SigninPage"
+            android:exported="false" />
+        <activity
+            android:name=".Customer.LocationOfCursaloon"
+            android:exported="false"/>
+
+        <activity
+            android:name=".Owner.serviceDetails"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Salon_app_6" />
+        <activity
+            android:name="com.razorpay.CheckoutActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:theme="@style/CheckoutTheme" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <data
+                    android:host="rzp.io"
+                    android:scheme="io.rzp" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCnwnEBLtGsVt-_Nx9BOibpIj3TfkZwUcs" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCnwnEBLtGsVt-_Nx9BOibpIj3TfkZwUcs" />
+    </application>
+
+</manifest>

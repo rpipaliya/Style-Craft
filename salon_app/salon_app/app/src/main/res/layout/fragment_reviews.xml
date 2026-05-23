@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_above="@+id/bottomLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:context=".Customer.reviewsFragment">
+
+            <!-- Review & Ratings TextView -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Review &amp; Ratings"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Rating layout -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <!-- Average Rating TextView -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginRight="30dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/avg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4.5"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="30sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="out of 5"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <!-- RatingBars -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="right"
+                    android:orientation="vertical">
+
+                    <!-- RatingBar 5 -->
+                    <RatingBar
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:backgroundTint="@color/yellow"
+                        android:scaleX="0.70"
+                        android:scaleY="0.60" />
+
+                    <!-- RatingBar 4 -->
+                    <RatingBar
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:layout_marginRight="3dp"
+                        android:numStars="4"
+                        android:scaleX="0.70"
+                        android:scaleY="0.60" />
+
+                    <!-- RatingBar 3 -->
+                    <RatingBar
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:layout_marginRight="5dp"
+                        android:numStars="3"
+                        android:scaleX="0.70"
+                        android:scaleY="0.60" />
+
+                    <!-- RatingBar 2 -->
+                    <RatingBar
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:layout_marginRight="7dp"
+                        android:numStars="2"
+                        android:scaleX="0.70"
+                        android:scaleY="0.60" />
+
+                    <!-- RatingBar 1 -->
+                    <RatingBar
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:layout_marginRight="9dp"
+                        android:numStars="1"
+                        android:scaleX="0.70"
+                        android:scaleY="0.60" />
+                </LinearLayout>
+
+                <!-- ProgressBars -->
+                <LinearLayout
+                    android:layout_width="127dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <!-- ProgressBar 5 -->
+                    <ProgressBar
+                        android:id="@+id/star5"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:indeterminate="false" />
+
+                    <!-- ProgressBar 4 -->
+                    <ProgressBar
+                        android:id="@+id/star4"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:indeterminate="false" />
+
+                    <!-- ProgressBar 3 -->
+                    <ProgressBar
+                        android:id="@+id/star3"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:indeterminate="false" />
+
+                    <!-- ProgressBar 2 -->
+                    <ProgressBar
+                        android:id="@+id/star2"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:indeterminate="false" />
+
+                    <!-- ProgressBar 1 -->
+                    <ProgressBar
+                        android:id="@+id/star1"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:progressTint="@color/yellow"
+                        android:indeterminate="false"
+                        android:progress="20" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Write Review TextView and RatingBar -->
+            <LinearLayout
+                android:id="@+id/ratingLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Write Review"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RatingBar
+                    android:id="@+id/addratting"
+                    android:progressTint="@color/yellow"
+                    android:layout_marginRight="-50dp"
+                    android:layout_marginLeft="-40dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:scaleX="0.55"
+                    android:scaleY="0.55" />
+
+            </LinearLayout>
+            <!-- RecyclerView to display reviews -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/reviewsRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ratingLayout"
+                android:padding="9dp" />
+
+
+            <!-- Repeat the above layout for each review -->
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout
+        android:id="@+id/bottomLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="10dp"
+       >
+
+        <EditText
+            android:id="@+id/reviewEditText"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:hint="Write your review here..."
+            android:textColorHint="@color/gray"
+            android:minHeight="38dp"
+            android:background="@drawable/edit_text_border" />
+
+        <ImageButton
+            android:id="@+id/sendButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:scaleType="centerInside"
+            android:layout_marginStart="16dp"
+            android:background="#00000000"
+            android:src="@drawable/send" />
+
+
+    </LinearLayout>
+</RelativeLayout>

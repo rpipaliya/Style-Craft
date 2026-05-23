@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "867737509692",
+    "project_id": "saloon-app-7913d",
+    "storage_bucket": "saloon-app-7913d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867737509692:android:352a4dfaec520138194839",
+        "android_client_info": {
+          "package_name": "com.exam.salon_app_6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_n3brMkdOB_kHBVoDVXv10YhZFTSe1mY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867737509692:android:3e3213f1489c334e194839",
+        "android_client_info": {
+          "package_name": "com.example.salon_app_6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_n3brMkdOB_kHBVoDVXv10YhZFTSe1mY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

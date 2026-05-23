@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".CustomerSignupPage">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="590dp"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/registration">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/reg_gredient"/>
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="100dp"
+                android:text="Create an Account"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="35dp"
+                android:textStyle="bold"></TextView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="35dp"></View>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Name"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_account_circle_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtcustname"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="text"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email address"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_call_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtcustemil"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="text"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contact Number"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_email_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtcustcontact"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_password_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtcustpassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="textPassword"
+                    android:maxLength="11"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/commonAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Confirm password"
+                android:inputType="textEmailAddress"
+                android:textColorHint="#939292"
+                app:boxStrokeColor="#f4dfc8"
+                app:endIconMode="clear_text"
+                app:endIconTint="#F4DFC8"
+
+                app:hintTextColor="#F4DFC8"
+                app:startIconDrawable="@drawable/baseline_password_24"
+                app:startIconTint="#F4DFC8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtcustconfirmpassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:background="@color/graydark"
+                    android:inputType="textPassword"
+                    android:maxLength="11"
+                    android:textColor="#F4DFC8"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="20dp"></View>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btncustsignup"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/colorPrimaryDark"
+                android:text="Sign up"
+                android:textColor="@color/black"
+                android:textSize="18dp">
+
+            </androidx.appcompat.widget.AppCompatButton>
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="20dp"></View>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="By Countinig Sigu up you agree to the following terms $ Conditions without reservation"
+                android:textAlignment="center"
+                android:textColor="@color/gray"
+                android:textSize="14dp">
+
+            </TextView>
+
+            <LinearLayout
+                android:id="@+id/custsignin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alerady have an account?"
+                    android:textColor="@color/gray"
+                    android:textSize="16dp"></TextView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" Sign in"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="16dp"></TextView>
+            </LinearLayout>
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+</RelativeLayout>

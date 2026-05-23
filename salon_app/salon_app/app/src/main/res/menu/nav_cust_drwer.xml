@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn = "navigation_view">
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:icon="@drawable/home_icon"
+            android:title="Home"/>
+
+        <item
+            android:icon="@drawable/service_icon"
+            android:title="Settings"/>
+
+        <item
+            android:icon="@drawable/profile_icon"
+            android:title="Profile"/>
+
+    </group>
+    <item
+        android:title="">
+
+        <menu>
+            <item
+                android:icon="@drawable/logout_icon"
+                android:title="Logout"/>
+        </menu>
+
+    </item>
+
+</menu>

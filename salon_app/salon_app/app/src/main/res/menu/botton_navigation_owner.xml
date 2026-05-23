@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/home_icon"/>
+    <item
+        android:title="Service"
+        android:icon="@drawable/service_icon"/>
+    <item
+        android:title="Booking"
+        android:icon="@drawable/booking_icon"/>
+    <item
+        android:title="Reports"
+        android:icon="@drawable/report"/>
+    <item
+        android:title="Setting"
+        android:icon="@drawable/setting_icon"/>
+
+</menu>

@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:padding="4dp"
+            android:src="@drawable/baseline_arrow_back_24"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:text="View Service"
+            android:textColor="@color/black"
+            android:textSize="18dp" />
+    </androidx.appcompat.widget.Toolbar>
+    <ScrollView
+        android:layout_below="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".Owner.serviceDetails">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_above="@+id/btnAddService"
+                tools:context=".details">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/gradient">
+                    <ImageView
+
+                        android:id="@+id/mainImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="250dp"
+                        android:background="@drawable/home"
+                        android:scaleType="fitXY" />
+
+
+                </RelativeLayout>
+
+
+                <RelativeLayout
+                    android:id="@+id/txtmap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="25dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                </RelativeLayout>
+
+
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="25dp"
+                    android:layout_below="@+id/cv1"
+                    android:layout_alignRight="@+id/cv1"
+                    android:elevation="0dp"
+                    android:layout_marginTop="-25dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/plusIcon"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/tranceperentBlack"
+                        android:onClick="onPlusIconClick"
+                        android:tint="@color/black"
+                        android:src="@drawable/baseline_edit_24" />
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_marginTop="110dp"
+                    android:id="@+id/cv1"
+                    android:layout_width="130dp"
+                    android:layout_height="130dp"
+                    android:layout_below="@+id/txtmap"
+                    android:layout_centerInParent="true"
+                    app:cardCornerRadius="130dp"
+                    app:cardElevation="100dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/image"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="fitXY"
+                        app:shapeAppearanceOverlay="@style/circular"
+                        app:strokeColor="@color/tranceperentBlack"
+                        app:strokeWidth="15dp"/>
+
+                </androidx.cardview.widget.CardView>
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="400dp"
+                        app:cardCornerRadius="30dp"
+                        app:cardElevation="0dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:padding="28dp">
+
+                            <LinearLayout
+                                android:layout_marginTop="50dp"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/baseline_category_24"
+                                    app:tint="@color/gray" />
+
+                                <LinearLayout
+                                    android:layout_width="230dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginLeft="15dp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Category"
+                                        android:textColor="@color/gray"
+                                        android:textSize="12dp"></TextView>
+
+                                    <EditText
+                                        android:id="@+id/txtCategory"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="16dp"
+                                        android:text="Hair"
+                                        android:background="@color/white"
+                                        android:layout_marginTop="-2dp"
+                                        android:focusableInTouchMode="false"/>
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/editCategory"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="50dp"
+                                    android:src="@drawable/baseline_edit_24"
+                                    app:tint="@color/gray" />
+                            </LinearLayout>
+
+
+                            <View
+                                android:layout_width="wrap_content"
+                                android:layout_height="30dp" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/ic_baseline_airline_seat_recline_extra_24"
+                                    app:tint="@color/gray"></ImageView>
+
+                                <LinearLayout
+                                    android:layout_width="230dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginLeft="15dp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="250dp"
+                                        android:layout_height="wrap_content"
+                                        android:text="Service Name"
+                                        android:textColor="@color/gray"
+                                        android:textSize="12dp"/>
+
+                                    <EditText
+                                        android:layout_marginTop="-2dp"
+                                        android:focusableInTouchMode="false"
+                                        android:id="@+id/txtService"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:textColor="@color/black"
+                                        android:textSize="16dp"
+                                        android:background="@color/white"/>
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/editName"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="50dp"
+                                    android:src="@drawable/baseline_edit_24"
+                                    app:tint="@color/gray" />
+                            </LinearLayout>
+
+
+                            <View
+                                android:layout_width="wrap_content"
+                                android:layout_height="30dp" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/baseline_currency_rupee_24"
+                                    app:tint="@color/gray" />
+
+                                <LinearLayout
+                                    android:layout_width="230dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="15dp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Price"
+                                        android:textColor="@color/gray"
+                                        android:textSize="12dp"></TextView>
+
+                                    <EditText
+                                        android:id="@+id/txtPrice"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="16dp"
+                                        android:layout_marginTop="-2dp"
+                                        android:focusableInTouchMode="false"
+                                        android:background="@color/white" />
+
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/editPrice"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="50dp"
+                                    android:src="@drawable/baseline_edit_24"
+                                    app:tint="@color/gray" />
+                            </LinearLayout>
+
+                            <View
+                                android:layout_width="wrap_content"
+                                android:layout_height="30dp" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/baseline_access_time_24"
+                                    app:tint="@color/gray"></ImageView>
+
+                                <LinearLayout
+                                    android:layout_width="230dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginLeft="15dp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="250dp"
+                                        android:layout_height="wrap_content"
+                                        android:text="Time"
+                                        android:textColor="@color/gray"
+                                        android:textSize="12dp"></TextView>
+
+                                    <EditText
+                                        android:layout_marginTop="-2dp"
+                                        android:focusableInTouchMode="false"
+                                        android:id="@+id/txtTime"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="16dp"
+                                        android:background="@color/white" />
+
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/editTime"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="50dp"
+                                    android:src="@drawable/baseline_edit_24"
+                                    app:tint="@color/gray" />
+                            </LinearLayout>
+
+                            <View
+                                android:layout_width="wrap_content"
+                                android:layout_height="30dp" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/baseline_description_24"
+                                    app:tint="@color/gray"></ImageView>
+
+                                <LinearLayout
+                                    android:layout_width="230dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="15dp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="250dp"
+                                        android:layout_height="wrap_content"
+                                        android:text="Description"
+                                        android:textColor="@color/gray"
+                                        android:textSize="12dp"
+                                        />
+
+                                    <EditText
+                                        android:layout_marginTop="-2dp"
+                                        android:focusableInTouchMode="false"
+                                        android:id="@+id/txtDescription"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="16dp"
+                                        android:maxLines="3"
+                                        android:background="@color/white"
+                                        />
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/editDescription"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="50dp"
+                                    android:src="@drawable/baseline_edit_24"
+                                    app:tint="@color/gray" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </RelativeLayout>
+        </FrameLayout>
+    </ScrollView>
+
+</RelativeLayout>

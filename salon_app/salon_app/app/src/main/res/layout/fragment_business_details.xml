@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".Owner.BusinessDetails">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="20dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- Shop Name Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/commonAttributes"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:hint="Shop Name"
+                    android:inputType="textEmailAddress"
+                    android:textColorHint="@color/gray"
+                    app:boxStrokeColor="@color/gray"
+                    app:hintTextColor="@color/gray">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/udtShopName"
+                        android:layout_width="match_parent"
+                        android:layout_height="51dp"
+                        android:focusable="false"
+                        android:inputType="text"
+                        android:textColor="@color/black"
+                        tools:ignore="TextContrastCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <ImageView
+                    android:id="@+id/udtShopNameIcon"
+                    android:layout_height="match_parent"
+                    android:layout_width="40dp"
+                    android:padding="10dp"
+                    android:src="@drawable/baseline_edit_24"
+                    app:tint="#838383" />
+            </LinearLayout>
+
+            <!-- Shop Address Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/commonAttributes"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:hint="Shop Address"
+                    android:inputType="textEmailAddress"
+                    android:layout_marginTop="5dp"
+                    android:textColorHint="@color/gray"
+                    app:boxStrokeColor="@color/gray"
+                    app:hintTextColor="@color/gray">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/udtShopAddress"
+                        android:layout_width="match_parent"
+                        android:layout_height="51dp"
+                        android:inputType="text"
+                        android:focusable="false"
+                        android:textColor="@color/black"
+                        tools:ignore="TextContrastCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <ImageView
+                    android:id="@+id/udtShopAddressIcon"
+                    android:layout_height="match_parent"
+                    android:layout_width="40dp"
+                    android:padding="10dp"
+                    android:src="@drawable/baseline_edit_24"
+                    android:onClick="onEditNameClick"
+                    app:tint="#838383" />
+            </LinearLayout>
+
+            <!-- Shop Image Section -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:textSize="18dp"
+                android:textColor="@color/black"
+                android:drawableStart="@drawable/txtaddimag"
+                android:layout_marginTop="5dp"
+                android:text="  Your Shop Image Upload"></TextView>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView_bu"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <ImageButton
+                android:id="@+id/shopimageadd"
+                android:layout_marginTop="10dp"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:src="@drawable/txtaddimag"
+                ></ImageButton>
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

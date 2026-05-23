@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".UserSelection">
+    <RelativeLayout
+        android:layout_width="700dp"
+        android:layout_height="650dp"
+        android:background="@drawable/userselction">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/gradient"></ImageView>
+    </RelativeLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Your Roal"
+        android:textAlignment="center"
+        android:layout_marginTop="480dp"
+        android:textColor="@color/white"
+        android:fontFamily="cursive"
+        android:textSize="40dp"></TextView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginTop="560dp">
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/roalOwner"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:text="Salon Owner"
+            android:textColor="@color/black"
+            android:textSize="16dp"></androidx.appcompat.widget.AppCompatButton>
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/roalCust"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:text="Customer"
+            android:textColor="@color/black"
+            android:textSize="16dp"></androidx.appcompat.widget.AppCompatButton>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/roalSignin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginTop="730dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:textSize="16dp"
+            android:text="Alerady have an account?"></TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Sign in"
+            android:textSize="16dp"
+            android:textColor="@color/colorPrimaryDark"
+            ></TextView>
+    </LinearLayout>
+</RelativeLayout>

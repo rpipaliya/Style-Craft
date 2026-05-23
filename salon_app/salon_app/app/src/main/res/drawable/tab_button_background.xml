@@ -1,0 +1,16 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/selected_button_color" />
+            <corners android:radius="8dp" />
+            <stroke android:color="@color/selected_button_outline_color" android:width="2dp"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/default_button_color" />
+            <corners android:radius="8dp" />
+            <stroke android:color="@color/default_button_outline_color" android:width="2dp"/>
+        </shape>
+    </item>
+</selector>

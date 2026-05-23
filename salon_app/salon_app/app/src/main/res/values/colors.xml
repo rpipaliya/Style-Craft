@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimaryDark">#F4DFC8</color>
+
+    <!--normal colors-->
+    <color name="gray">#6B6B6B</color>
+
+
+    <!--colors for light mode-->
+    <color name="graydark">#B2272727</color>
+    <color name="whiteTextColor">#fff</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FF00</color>
+    <color name="heart">#F9595F</color>
+    <color name="green">#3B8633</color>
+    <color name="yellow">#FF9800</color>
+
+
+    <color name="best_salon_color">#000000</color>
+
+
+    <!--    nev-->
+
+
+    <color name="tranceperentBlack">#4B000000</color>
+    <color name="nonskin">#FAF6F0</color>
+    <color name="blues">#0371F8</color>
+
+
+    <color name="selected_button_color">@color/nonskin</color>
+    <color name="default_button_color">@color/whiteTextColor</color>
+    <color name="selected_button_outline_color">@color/black</color>
+    <color name="default_button_outline_color">@color/tranceperentBlack</color>
+
+
+    <!--    nev-->
+
+
+    <color name="indicator_bg">#61D8D8D8</color>
+
+</resources>

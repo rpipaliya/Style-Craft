@@ -1,0 +1,105 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".Customer.userProfile"
+    android:background="@drawable/profileimage"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="73dp"
+        android:layout_marginEnd="140dp"
+        app:cardCornerRadius="100dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/intro1" />
+
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="160dp"
+        android:layout_marginLeft="220dp"
+        android:backgroundTint="#F4DFC8"
+        app:cardCornerRadius="100dp">
+        <ImageView
+            android:id="@+id/plusIcon"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/baseline_add_24"
+            android:onClick="onPlusIconClick" />
+
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="-1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="200dp"
+            android:layout_marginRight="20dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="cursive"
+                android:text="Update Profile "
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="35dp"
+                android:textStyle="bold"></TextView>
+
+            <com.google.android.material.tabs.TabLayout
+                android:layout_below="@+id/imglayout"
+                android:layout_marginTop="30dp"
+                android:id="@+id/tablayout"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:backgroundTint="#006B6B6B"
+                android:layout_gravity="center_horizontal"
+                app:tabBackground="@drawable/shape_indicator"
+                app:tabIndicator="@drawable/shape_indicator"
+                app:tabIndicatorColor="@color/gray"
+                app:tabIndicatorHeight="0dp"
+                app:tabMode="fixed"
+                app:tabIndicatorAnimationMode="elastic"
+                app:tabSelectedTextColor="@color/black"
+                app:tabGravity="center"
+                tools:ignore="MissingConstraints">
+            </com.google.android.material.tabs.TabLayout>
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:layout_below="@+id/tablayout"
+                android:layout_marginTop="30dp"
+                android:id="@+id/viewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
