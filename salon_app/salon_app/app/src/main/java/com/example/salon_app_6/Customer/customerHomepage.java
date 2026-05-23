@@ -62,6 +62,7 @@ public class customerHomepage extends Fragment {
     TextView categorySeeAll, saloonSeeAll, topSeeAll;
     private int ratingCount = 0;
     private int totalRating = 0;
+    // TODO: Add your Mapbox access token from https://account.mapbox.com/
     static String MAPBOX_ACCESS_TOKEN = "";
     ImageSlider imageSlider;
     List<SlideModel> slideModels = new ArrayList<>();
